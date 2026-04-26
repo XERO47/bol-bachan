@@ -1,0 +1,12 @@
+client/venv/
+client/build/
+client/dist/
+client/__pycache__/
+client/*.pyc
+client/.env
+server/venv/
+server/__pycache__/
+server/*.pyc
+server/.env
+*.log
+.DS_Store

@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(bash deploy.sh 101.53.140.84 deepfake123)",
+      "Bash(curl -s --max-time 5 \"http://101.53.140.84:8000/health\" -H \"x-token: deepfake123\")"
+    ]
+  }
+}

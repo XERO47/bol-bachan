@@ -1,0 +1,8 @@
+insightface>=0.7.3
+onnxruntime-gpu>=1.17.0
+opencv-python-headless>=4.9.0
+numpy>=1.26.0
+pyzmq>=25.1.0
+fastapi>=0.110.0
+uvicorn>=0.29.0
+python-multipart>=0.0.9
